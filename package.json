@@ -1,0 +1,9 @@
+{
+  "name": "skills-dojo-game",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A retro training game about working well with AI",
+  "scripts": { "start": "python3 -m http.server 8000 --directory site", "test": "node --test test/rules.test.mjs", "play": "node test/play.mjs" },
+  "devDependencies": { "playwright-core": "^1.50.0" }
+}
